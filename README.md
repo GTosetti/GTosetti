@@ -1,0 +1,31 @@
+### Juan Guillermo Nicolás Tosetti
+
+SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
+
+[guillermotosetti.com](https://guillermotosetti.com) · [LinkedIn](https://www.linkedin.com/in/guillermo-tosetti/) · [SOC Home Lab](https://github.com/GTosetti/Home-Lab) · [Eslabon v2](https://github.com/GTosetti/eslabon-v2)
+
+### Open-source contributions
+
+**17 PRs merged · 32 published and under review**
+
+| Project | Fix |
+|---|---|
+| [splunk/security_content #4462](https://github.com/splunk/security_content/pull/4462) | Failed-MFA detection evaluated over 60 min instead of 10 |
+| [Yamato-Security/hayabusa #1971](https://github.com/Yamato-Security/hayabusa/pull/1971) | `Data[n]` index past the 127th array element |
+| [Yamato-Security/hayabusa-rules #1128](https://github.com/Yamato-Security/hayabusa-rules/pull/1128) | Details output of three Sysmon rules and event 1102 |
+| [EricZimmerman/evtx #279](https://github.com/EricZimmerman/evtx/pull/279) | Empty columns in Kernel-PnP 400/410 and Sysmon 10 maps |
+| [fleetdm/fleet #60136](https://github.com/fleetdm/fleet/pull/60136) | Two inverted CIS Windows Firewall policy checks |
+| [wagga40/Zircolite #193](https://github.com/wagga40/Zircolite/pull/193) | ECS fields overwritten, so Sigma rules missed events |
+| [Yamato-Security/hayabusa #1967](https://github.com/Yamato-Security/hayabusa/pull/1967) | Wrong uptime days in computer-metrics |
+| [Yamato-Security/hayabusa-rules #1124](https://github.com/Yamato-Security/hayabusa-rules/pull/1124) | 4674 service access rights shown as privileges |
+| [Yamato-Security/hayabusa-rules #1123](https://github.com/Yamato-Security/hayabusa-rules/pull/1123) | PowerShell 7 channel and RDS Gateway abbreviations |
+| [Yamato-Security/hayabusa-rules #1127](https://github.com/Yamato-Security/hayabusa-rules/pull/1127) | Windows 10/11 build table |
+| [EricZimmerman/evtx #278](https://github.com/EricZimmerman/evtx/pull/278) | Field paths in Security 4713, 4743 and 4776 maps |
+| [EricZimmerman/evtx #277](https://github.com/EricZimmerman/evtx/pull/277) | Ntfs 55 map that never applied |
+| [ForensicArtifacts/artifacts #688](https://github.com/ForensicArtifacts/artifacts/pull/688) | PowerShell 7 event log path |
+| [MISP/misp-objects #614](https://github.com/MISP/misp-objects/pull/614) | Source IP typed as destination in network-traffic |
+| [MISP/misp-objects #615](https://github.com/MISP/misp-objects/pull/615) | Categories MISP rejected for the attribute type |
+| [kubescape/regolibrary #1000](https://github.com/kubescape/regolibrary/pull/1000) | Control C-0257 could never fail |
+| [Bert-JanP/Hunting-Queries-Detection-Rules #65](https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules/pull/65) | Four KQL queries that failed to run |
+
+Each fix includes a reproduction and the primary source. Prepared with AI assistance (Claude Code), disclosed in every PR.
