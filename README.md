@@ -6,10 +6,13 @@ SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
 
 ### Open-source contributions
 
-**17 PRs merged · 32 published and under review**
+**20 PRs merged · 29 published and under review**
 
 | Project | Fix |
 |---|---|
+| [osquery/osquery #9362](https://github.com/osquery/osquery/pull/9362) | `kva_speculative_info` column always empty on Windows |
+| [jertel/elastalert2 #1785](https://github.com/jertel/elastalert2/pull/1785) | Spike rules that never fired on nested fields |
+| [RyanDFIR/hindsight #413](https://github.com/RyanDFIR/hindsight/pull/413) | Chrome downloads forced to Google Drive/OneDrive decoded as unknown |
 | [splunk/security_content #4462](https://github.com/splunk/security_content/pull/4462) | Failed-MFA detection evaluated over 60 min instead of 10 |
 | [Yamato-Security/hayabusa #1971](https://github.com/Yamato-Security/hayabusa/pull/1971) | `Data[n]` index past the 127th array element |
 | [Yamato-Security/hayabusa-rules #1128](https://github.com/Yamato-Security/hayabusa-rules/pull/1128) | Details output of three Sysmon rules and event 1102 |
