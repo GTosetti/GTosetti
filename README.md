@@ -6,10 +6,13 @@ SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
 
 ### Open-source contributions
 
-**20 PRs merged · 29 published and under review**
+**23 PRs merged · 25 published and under review**
 
 | Project | Fix |
 |---|---|
+| [demisto/content #46785](https://github.com/demisto/content/pull/46785) | Cortex XSOAR: Microsoft Sentinel indicator query ignored the expiry and IP filters |
+| [Velocidex/velociraptor #5179](https://github.com/Velocidex/velociraptor/pull/5179) | Scheduled-task action whitelist matched the task name |
+| [maester365/maester #2863](https://github.com/maester365/maester/pull/2863) | CISA MS.EXO.6.1 failed tenants sharing contacts with named domains |
 | [osquery/osquery #9362](https://github.com/osquery/osquery/pull/9362) | `kva_speculative_info` column always empty on Windows |
 | [jertel/elastalert2 #1785](https://github.com/jertel/elastalert2/pull/1785) | Spike rules that never fired on nested fields |
 | [RyanDFIR/hindsight #413](https://github.com/RyanDFIR/hindsight/pull/413) | Chrome downloads forced to Google Drive/OneDrive decoded as unknown |
