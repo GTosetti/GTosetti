@@ -6,10 +6,12 @@ SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
 
 ### Open-source contributions
 
-**23 PRs merged · 25 published and under review**
+**25 PRs merged · 23 published and under review**
 
 | Project | Fix |
 |---|---|
+| [MISP/misp-galaxy #1343](https://github.com/MISP/misp-galaxy/pull/1343) | Lumma Stealer attributed to the wrong Microsoft threat actor group |
+| [TheHive-Project/Cortex-Analyzers #1562](https://github.com/TheHive-Project/Cortex-Analyzers/pull/1562) | URLhaus analyzer left malicious URLs, domains and IPs without a summary tag |
 | [demisto/content #46785](https://github.com/demisto/content/pull/46785) | Cortex XSOAR: Microsoft Sentinel indicator query ignored the expiry and IP filters |
 | [Velocidex/velociraptor #5179](https://github.com/Velocidex/velociraptor/pull/5179) | Scheduled-task action whitelist matched the task name |
 | [maester365/maester #2863](https://github.com/maester365/maester/pull/2863) | CISA MS.EXO.6.1 failed tenants sharing contacts with named domains |
