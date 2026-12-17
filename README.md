@@ -6,10 +6,14 @@ SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
 
 ### Open-source contributions
 
-**25 PRs merged · 23 published and under review**
+**29 PRs merged · 19 under review**
 
 | Project | Fix |
 |---|---|
+| [MISP/PyMISP #1525](https://github.com/MISP/PyMISP/pull/1525) | URL objects for IP hosts got a `None` domain that MISP rejects |
+| [SigmaHQ/pySigma-backend-elasticsearch #272](https://github.com/SigmaHQ/pySigma-backend-elasticsearch/pull/272) | Kubernetes audit fields left unmapped in the ECS pipeline |
+| [SigmaHQ/pySigma #636](https://github.com/SigmaHQ/pySigma/pull/636) | SMB connectivity channels missing from the Windows logsource mapping |
+| [cloud-custodian/cloud-custodian #11384](https://github.com/cloud-custodian/cloud-custodian/pull/11384) | Cross-account filter crashed on policies with `NotAction` |
 | [MISP/misp-galaxy #1343](https://github.com/MISP/misp-galaxy/pull/1343) | Lumma Stealer attributed to the wrong Microsoft threat actor group |
 | [TheHive-Project/Cortex-Analyzers #1562](https://github.com/TheHive-Project/Cortex-Analyzers/pull/1562) | URLhaus analyzer left malicious URLs, domains and IPs without a summary tag |
 | [demisto/content #46785](https://github.com/demisto/content/pull/46785) | Cortex XSOAR: Microsoft Sentinel indicator query ignored the expiry and IP filters |
