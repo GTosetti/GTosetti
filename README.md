@@ -6,10 +6,11 @@ SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
 
 ### Open-source contributions
 
-**30 PRs merged · 19 under review**
+**31 PRs merged · 18 under review**
 
 | Project | Fix |
 |---|---|
+| [EricZimmerman/KapeFiles #1143](https://github.com/EricZimmerman/KapeFiles/pull/1143) | AppX target looked for the StateRepository databases one folder too deep |
 | [Velocidex/velociraptor #5262](https://github.com/Velocidex/velociraptor/pull/5262) | DHCP artifact read lease events from the Admin log instead of the Operational one |
 | [MISP/PyMISP #1525](https://github.com/MISP/PyMISP/pull/1525) | URL objects for IP hosts got a `None` domain that MISP rejects |
 | [SigmaHQ/pySigma-backend-elasticsearch #272](https://github.com/SigmaHQ/pySigma-backend-elasticsearch/pull/272) | Kubernetes audit fields left unmapped in the ECS pipeline |
