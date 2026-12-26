@@ -6,10 +6,13 @@ SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
 
 ### Open-source contributions
 
-**31 PRs merged · 18 under review**
+**34 PRs merged · 16 under review**
 
 | Project | Fix |
 |---|---|
+| [EricZimmerman/KapeFiles #1155](https://github.com/EricZimmerman/KapeFiles/pull/1155) | AppX target skipped the StateRepository `-wal` files and the `Packages` folder |
+| [microsoft/msticpy #968](https://github.com/microsoft/msticpy/pull/968) | Host file-event queries filtered on `DeviceID`, a column `DeviceFileEvents` doesn't have |
+| [Bert-JanP/Hunting-Queries-Detection-Rules #66](https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules/pull/66) | 14 Defender XDR queries moved off the deprecated `AADSignInEventsBeta` table |
 | [EricZimmerman/KapeFiles #1143](https://github.com/EricZimmerman/KapeFiles/pull/1143) | AppX target looked for the StateRepository databases one folder too deep |
 | [Velocidex/velociraptor #5262](https://github.com/Velocidex/velociraptor/pull/5262) | DHCP artifact read lease events from the Admin log instead of the Operational one |
 | [MISP/PyMISP #1525](https://github.com/MISP/PyMISP/pull/1525) | URL objects for IP hosts got a `None` domain that MISP rejects |
