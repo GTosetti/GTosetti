@@ -6,10 +6,12 @@ SOC & IAM Analyst · Detection Engineering · BTL1 · Córdoba, Argentina
 
 ### Open-source contributions
 
-**34 PRs merged · 16 under review**
+**36 PRs merged · 14 under review**
 
 | Project | Fix |
 |---|---|
+| [domainaware/parsedmarc #965](https://github.com/domainaware/parsedmarc/pull/965) | SMTP TLS report rows carried one policy's strings and MX patterns into the next |
+| [prowler-cloud/prowler #13604](https://github.com/prowler-cloud/prowler/pull/13604) | GCP logging checks passed when the only log sink was disabled |
 | [EricZimmerman/KapeFiles #1155](https://github.com/EricZimmerman/KapeFiles/pull/1155) | AppX target skipped the StateRepository `-wal` files and the `Packages` folder |
 | [microsoft/msticpy #968](https://github.com/microsoft/msticpy/pull/968) | Host file-event queries filtered on `DeviceID`, a column `DeviceFileEvents` doesn't have |
 | [Bert-JanP/Hunting-Queries-Detection-Rules #66](https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules/pull/66) | 14 Defender XDR queries moved off the deprecated `AADSignInEventsBeta` table |
